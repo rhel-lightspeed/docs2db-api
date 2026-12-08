@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.3] - 2026-12-08
+
+### Changed
+- Refresh runtime, development, build, and CI dependencies to current supported versions. Raise declared minimum versions so fresh installs do not resolve to the previously vulnerable dependency floors.
+- Update Renovate configuration to its current dependency-dashboard syntax.
+- Set the explicit pytest-asyncio fixture loop scope required by current pytest-asyncio releases.
+
 ## [0.3.2] - 2026-06-14
 
 ### Added
